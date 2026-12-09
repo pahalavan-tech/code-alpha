@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Language Translation Tool</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+    <main class="page-wrapper">
+        <section class="translator-card">
+            <!-- Header Section -->
+            <header class="card-header">
+                <h1>Language Translation Tool</h1>
+                <p class="subtitle">
+                    Translate text quickly across 8 languages using Flask and a live translation API.
+                </p>
+            </header>
+
+            <!-- Language Selection Bar -->
+            <div class="language-controls">
+                <div class="select-group">
+                    <label for="sourceLang">From</label>
+                    <select id="sourceLang" aria-label="Source Language">
+                        {% for code, name in languages.items() %}
+                            <option value="{{ code }}" {% if code == 'en' %}selected{% endif %}>
+                                {{ name }}
+                            </option>
+                        {% endfor %}
+                    </select>
+                </div>
+
+                <button
+                    type="button"
+                    id="swapBtn"
+                    class="btn btn-swap"
+                    title="Swap Languages"
+                    aria-label="Swap source and target languages"
+                >
+                    ⇄ Swap
+                </button>
+
+                <div class="select-group">
+                    <label for="targetLang">To</label>
+                    <select id="targetLang" aria-label="Target Language">
+                        {% for code, name in languages.items() %}
+                            <option value="{{ code }}" {% if code == 'ta' %}selected{% endif %}>
+                                {{ name }}
+                            </option>
+                        {% endfor %}
+                    </select>
+                </div>
+            </div>
+
+            <!-- Input and Output Text Areas -->
+            <div class="translation-grid">
+                <!-- Source Text Panel -->
+                <div class="text-panel">
+                    <div class="panel-header">
+                        <label for="sourceText">Enter Text</label>
+                        <span id="charCount" class="char-count">0 / 500</span>
+                    </div>
+                    <textarea
+                        id="sourceText"
+                        rows="6"
+                        maxlength="500"
+                        placeholder="Type or paste text to translate..."
+                    ></textarea>
+                </div>
+
+                <!-- Translated Output Panel -->
+                <div class="text-panel">
+                    <div class="panel-header">
+                        <span class="panel-label">Translated Text</span>
+                    </div>
+                    <div
+                        id="translatedText"
+                        class="output-box placeholder"
+                        aria-live="polite"
+                    >
+                        Your translation will appear here...
+                    </div>
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="action-buttons">
+                <button type="button" id="translateBtn" class="btn btn-primary">
+                    Translate
+                </button>
+                <button type="button" id="copyBtn" class="btn btn-secondary">
+                    Copy Translation
+                </button>
+                <button type="button" id="clearBtn" class="btn btn-outline">
+                    Clear
+                </button>
+            </div>
+
+            <!-- Loading, Error, and Status Feedback -->
+            <div id="loadingMessage" class="feedback feedback-loading hidden" role="status">
+                Translating, please wait...
+            </div>
+            <div id="errorMessage" class="feedback feedback-error hidden" role="alert"></div>
+            <div id="statusMessage" class="feedback feedback-success hidden" role="status"></div>
+        </section>
+    </main>
+
+    <!-- Link external JavaScript file -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
