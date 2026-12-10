@@ -1,0 +1,355 @@
+[
+  {
+    "id": 1,
+    "category": "Administration",
+    "question": "Who is the principal?",
+    "alternate_questions": [
+      "Tell me the principal's name.",
+      "Principal name please.",
+      "Who is the head of the college?"
+    ],
+    "answer": "The principal of the college is [Principal Name]. For official appointments, please contact [Principal Office Email] or [College Office Phone]."
+  },
+  {
+    "id": 2,
+    "category": "General Information",
+    "question": "What is the college name?",
+    "alternate_questions": [
+      "Tell me the name of the college.",
+      "Which college is this?",
+      "Full name of the institution"
+    ],
+    "answer": "The institution's name is [College Name], affiliated with [Affiliated University Name]."
+  },
+  {
+    "id": 3,
+    "category": "General Information",
+    "question": "Where is the college located?",
+    "alternate_questions": [
+      "What is the college address?",
+      "How can I reach the campus?",
+      "Where can I find the campus?",
+      "College location please."
+    ],
+    "answer": "The campus is located at [College Full Address, City, State, PIN Code]. Nearest landmark: [Nearest Landmark / Railway Station / Bus Stand]."
+  },
+  {
+    "id": 4,
+    "category": "Academics",
+    "question": "What courses are available?",
+    "alternate_questions": [
+      "Which programs and degrees does the college offer?",
+      "List of courses offered",
+      "What degree programs can I study here?"
+    ],
+    "answer": "The college offers undergraduate and postgraduate programs including [List of UG Courses, e.g., B.E./B.Tech, B.Sc., B.Com.] and [List of PG Courses, e.g., M.E./M.Tech, MBA, MCA]."
+  },
+  {
+    "id": 5,
+    "category": "Academics",
+    "question": "What departments are available?",
+    "alternate_questions": [
+      "List all departments in the college.",
+      "Which branches or streams exist?",
+      "Departments offered in this college"
+    ],
+    "answer": "Available academic departments include [Department 1, e.g., Computer Science and Engineering], [Department 2], [Department 3], [Department 4], and [Other Departments]."
+  },
+  {
+    "id": 6,
+    "category": "General Information",
+    "question": "What are the college working hours?",
+    "alternate_questions": [
+      "When does the college open and close?",
+      "What are the campus timings?",
+      "College timing and working days"
+    ],
+    "answer": "The college operates from [Start Time, e.g., 9:00 AM] to [End Time, e.g., 4:30 PM], [Working Days, e.g., Monday to Friday / Saturday]."
+  },
+  {
+    "id": 7,
+    "category": "Admissions",
+    "question": "How can I apply for admission?",
+    "alternate_questions": [
+      "What is the admission process?",
+      "How to get admission in this college?",
+      "Steps to apply for admission"
+    ],
+    "answer": "You can apply for admission online through [Admissions Portal URL] or in person at the Admissions Office at [Campus Address]. Check eligibility and entrance requirements at [Admissions Info Link]."
+  },
+  {
+    "id": 8,
+    "category": "Admissions",
+    "question": "What documents are required for admission?",
+    "alternate_questions": [
+      "Which certificates do I need to submit during admission?",
+      "Admission document checklist",
+      "Required papers for college admission"
+    ],
+    "answer": "Commonly required documents include [10th & 12th Mark Sheets], [Transfer Certificate (TC)], [Community/Category Certificate if applicable], [Entrance Exam Scorecard], [Passport-size Photographs], and [Government ID Proof]. Please verify the full checklist at [Admissions Office Contact]."
+  },
+  {
+    "id": 9,
+    "category": "Campus Facilities",
+    "question": "Is hostel accommodation available?",
+    "alternate_questions": [
+      "Does the college provide hostel facilities?",
+      "Are there separate hostels for boys and girls?",
+      "Hostel room availability and details"
+    ],
+    "answer": "Yes, separate hostel accommodation is available for [Boys / Girls] with [Room Type, e.g., single/shared rooms, mess facility, and Wi-Fi]. For hostel fees and allotment, contact [Hostel Warden / Office Contact]."
+  },
+  {
+    "id": 10,
+    "category": "Campus Facilities",
+    "question": "Is transportation available?",
+    "alternate_questions": [
+      "Does the college have bus facilities?",
+      "How do students commute by college bus?",
+      "College transport routes and bus facility"
+    ],
+    "answer": "Yes, the college provides bus transportation covering [List of Bus Routes / Nearby Towns]. For route schedules and transport pass fees, contact [Transport Coordinator Contact]."
+  },
+  {
+    "id": 11,
+    "category": "Campus Facilities",
+    "question": "What are the library timings?",
+    "alternate_questions": [
+      "When is the college library open?",
+      "Library opening and closing hours",
+      "Can students use the library on weekends?"
+    ],
+    "answer": "The central library is open from [Library Opening Time] to [Library Closing Time] on [Library Working Days], and [Weekend / Exam-time Hours if applicable]."
+  },
+  {
+    "id": 12,
+    "category": "Placements",
+    "question": "What is the placement process?",
+    "alternate_questions": [
+      "How do campus placements work?",
+      "Tell me about training and placement cell activities.",
+      "How do companies recruit students?"
+    ],
+    "answer": "The Training and Placement Cell conducts [Aptitude & Technical Training], [Mock Interviews], and [Pre-placement Talks], followed by [Company Written Tests and Interviews]. For placement queries, contact [Placement Cell Email]."
+  },
+  {
+    "id": 13,
+    "category": "Fees & Scholarships",
+    "question": "What is the fee structure?",
+    "alternate_questions": [
+      "How much is the tuition fee?",
+      "Tell me about course fees and payment details.",
+      "Annual college fees"
+    ],
+    "answer": "Tuition and other academic fees vary by program: [UG Fee Range / Details] and [PG Fee Range / Details]. Please check the official fee schedule at [Fee Structure Page URL] or contact [Accounts Office Email]."
+  },
+  {
+    "id": 14,
+    "category": "Fees & Scholarships",
+    "question": "Are scholarships available?",
+    "alternate_questions": [
+      "Does the college offer financial aid or scholarships?",
+      "How can I apply for a scholarship?",
+      "Merit and government scholarship details"
+    ],
+    "answer": "Yes, students can apply for [Government Scholarships], [Merit-based Fee Waivers], and [Management Scholarships] subject to eligibility criteria. Visit the Scholarship Desk or email [Scholarship Coordinator Email] for deadlines."
+  },
+  {
+    "id": 15,
+    "category": "Campus Facilities",
+    "question": "Is there a sports facility?",
+    "alternate_questions": [
+      "What games and sports facilities does the college have?",
+      "Is there a playground or gym on campus?",
+      "Sports activities and grounds"
+    ],
+    "answer": "Yes, the campus provides facilities for [Outdoor Sports, e.g., cricket, football, basketball, athletics] and [Indoor Games / Gymnasium]. Contact the Physical Education Department at [Sports Department Contact] for team trials."
+  },
+  {
+    "id": 16,
+    "category": "Admissions",
+    "question": "What is the eligibility criteria for admission?",
+    "alternate_questions": [
+      "Minimum marks required for admission",
+      "Who can apply for UG and PG courses?",
+      "Admission qualification requirements"
+    ],
+    "answer": "Applicants must meet the minimum qualifying marks of [Minimum Percentage / Grade Requirement] in [Qualifying Exam, e.g., 10+2 or Bachelor's Degree] and hold a valid score in [Required Entrance Exam if applicable]."
+  },
+  {
+    "id": 17,
+    "category": "Admissions",
+    "question": "When do admissions start?",
+    "alternate_questions": [
+      "What is the last date to apply for admission?",
+      "Admission schedule and deadlines",
+      "When does the admission portal open?"
+    ],
+    "answer": "Admissions typically open in [Admission Start Month] and close on [Application Deadline Date]. Please check [Admissions Website URL] for updated dates."
+  },
+  {
+    "id": 18,
+    "category": "Campus Facilities",
+    "question": "Is Wi-Fi available on campus?",
+    "alternate_questions": [
+      "Do students get internet access in college?",
+      "Campus Wi-Fi and internet facility",
+      "How to connect to college Wi-Fi?"
+    ],
+    "answer": "Yes, campus-wide Wi-Fi is available in academic blocks, labs, the library, and hostels. Students can obtain login credentials from [IT Support Desk / System Admin Email]."
+  },
+  {
+    "id": 19,
+    "category": "Campus Facilities",
+    "question": "Is there a canteen or cafeteria on campus?",
+    "alternate_questions": [
+      "Where can students buy food on campus?",
+      "Canteen timings and food facilities",
+      "Does the college have a cafeteria?"
+    ],
+    "answer": "Yes, the college canteen serves hygienic snacks, meals, and beverages from [Canteen Opening Time] to [Canteen Closing Time] on working days."
+  },
+  {
+    "id": 20,
+    "category": "Campus Facilities",
+    "question": "Are computer labs and laboratories well equipped?",
+    "alternate_questions": [
+      "Tell me about the college lab facilities.",
+      "Do departments have practical laboratories?",
+      "Computer lab availability"
+    ],
+    "answer": "Each department maintains dedicated laboratories equipped with [Lab Equipment / Software Details], and computer labs are accessible during [Lab Timings]."
+  },
+  {
+    "id": 21,
+    "category": "Academics",
+    "question": "What is the minimum attendance requirement?",
+    "alternate_questions": [
+      "How much attendance is compulsory for exams?",
+      "Attendance percentage rule",
+      "Can I write exams with low attendance?"
+    ],
+    "answer": "Students are required to maintain at least [Minimum Attendance Percentage, e.g., 75%] attendance in each semester as per [Affiliated University / College] regulations."
+  },
+  {
+    "id": 22,
+    "category": "Academics",
+    "question": "How are semester examinations conducted?",
+    "alternate_questions": [
+      "When are internal and semester exams held?",
+      "Tell me about the examination and grading system.",
+      "Exam schedule and pattern"
+    ],
+    "answer": "Assessment includes [Internal Assessments / Continuous Evaluation] during the semester followed by end-semester university/college examinations in [Exam Months, e.g., November/December and April/May]."
+  },
+  {
+    "id": 23,
+    "category": "Academics",
+    "question": "What is the academic calendar and holiday list?",
+    "alternate_questions": [
+      "When do classes start and when are holidays?",
+      "Where can I find the college holiday calendar?",
+      "Semester start dates and vacation"
+    ],
+    "answer": "The academic calendar and official holiday list are published at the start of each semester on [College Portal / Website URL] and department notice boards."
+  },
+  {
+    "id": 24,
+    "category": "Placements",
+    "question": "Which companies visit the campus for placements?",
+    "alternate_questions": [
+      "Who are the top recruiters at the college?",
+      "List of recruiting companies",
+      "Placement recruiters and packages"
+    ],
+    "answer": "Recruiting organizations include [Company 1], [Company 2], [Company 3], and other core/IT firms. Full placement statistics are available on [Placement Page URL]."
+  },
+  {
+    "id": 25,
+    "category": "Placements",
+    "question": "Does the college support internships?",
+    "alternate_questions": [
+      "Can students do internships during the course?",
+      "How does the college help with internships?",
+      "Internship cell and industrial training"
+    ],
+    "answer": "Yes, students are encouraged to complete industry internships during [Semester / Vacation Period]. The [Training & Placement Cell / Department Coordinator] provides NOC letters and industry referrals."
+  },
+  {
+    "id": 26,
+    "category": "Student Support",
+    "question": "Is there a medical or first-aid facility on campus?",
+    "alternate_questions": [
+      "What happens if a student falls sick in college?",
+      "Medical room and health center details",
+      "Healthcare support on campus"
+    ],
+    "answer": "Yes, a campus health center / first-aid room is available at [Medical Room Location] with [Nurse / Doctor Availability] and emergency tie-up with [Nearby Hospital Name]."
+  },
+  {
+    "id": 27,
+    "category": "Student Support",
+    "question": "What is the anti-ragging policy?",
+    "alternate_questions": [
+      "Is the campus ragging-free?",
+      "How can a student report ragging or harassment?",
+      "Anti-ragging committee contact"
+    ],
+    "answer": "The college maintains a strict zero-tolerance anti-ragging policy in accordance with UGC/AICTE guidelines. Students can report any concern to the Anti-Ragging Squad at [Anti-Ragging Helpline / Email]."
+  },
+  {
+    "id": 28,
+    "category": "Student Support",
+    "question": "How can I get a bonafide or transfer certificate?",
+    "alternate_questions": [
+      "Procedure to apply for bonafide certificate",
+      "How to get my TC or study certificate?",
+      "Document request from college office"
+    ],
+    "answer": "To request a Bonafide Certificate, Transfer Certificate, or Conduct Certificate, submit the application form at [Student Section / Administrative Office] along with [Required ID / No-Dues Form]."
+  },
+  {
+    "id": 29,
+    "category": "Student Support",
+    "question": "What should I do if I lose my student ID card?",
+    "alternate_questions": [
+      "How to apply for a duplicate ID card?",
+      "Lost college identity card replacement",
+      "Duplicate student ID process"
+    ],
+    "answer": "Report the lost ID card immediately to [Student Affairs / Admin Office] and submit a duplicate ID request form with [Duplicate Card Fee if applicable] and a recent photograph."
+  },
+  {
+    "id": 30,
+    "category": "Student Life",
+    "question": "Are there student clubs and cultural activities?",
+    "alternate_questions": [
+      "What extracurricular activities and fests are held?",
+      "Technical clubs and cultural events",
+      "How to join student clubs?"
+    ],
+    "answer": "Yes, students can participate in [Technical Clubs], [Coding / AI Communities], [Cultural Club], [NSS / NCC], and annual fests such as [Annual Fest Name]."
+  },
+  {
+    "id": 31,
+    "category": "General Information",
+    "question": "Is there a dress code for students?",
+    "alternate_questions": [
+      "Do students have a college uniform?",
+      "What is the dress code policy?",
+      "Uniform rules on campus"
+    ],
+    "answer": "Students are expected to follow [Dress Code / Uniform Policy, e.g., formal/smart casual attire or department uniform on lab days] as specified in the student handbook."
+  },
+  {
+    "id": 32,
+    "category": "General Information",
+    "question": "How can I contact the college office?",
+    "alternate_questions": [
+      "What is the college phone number and email?",
+      "Official college website and contact details",
+      "Helpdesk contact information"
+    ],
+    "answer": "You can reach the college office by phone at [College Phone Number], by email at [Official College Email], or visit the website at [Official College Website URL]."
+  }
+]
